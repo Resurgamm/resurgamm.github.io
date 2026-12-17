@@ -11,7 +11,7 @@
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@700&amp;family=Inter:wght@300;400;500;600;700;800;900&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@700&amp;family=Inter:wght@400;500;600;700;800;900&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/swiss.css">
     <script src="/assets/js/swiss.js" defer></script>
 </head>
@@ -81,32 +81,43 @@
                         </a>
                     </div>
                 </div>
-            </div>
 
-            <section id="research" class="about-subsection" aria-labelledby="research-heading">
-                <h2 id="research-heading" class="subsection-heading">Research Interests</h2>
-                <p>My research interest is what I call <strong>Child-Centric AI</strong>, which sits at the intersection of Multimodal LLMs, AI for healthcare, and World Models. My research explores <strong>Child-Centric AI</strong> through two interconnected themes.</p>
-                <ol class="research-themes">
-                    <li>
-                        <h3>Cognition-Inspired AI</h3>
-                        <p>Study how children acquire perception, knowledge, and reasoning from limited observations and abstractions, and progressively learn about the world. Draw inspiration from <strong>how children learning</strong> to enhance the ability of MLLMs to understand and reason about spatial relationships, 3D scenes, and temporal dynamics.</p>
-                    </li>
-                    <li>
-                        <h3>Pediatric Foundation Models</h3>
-                        <p>Develop foundation models for children's neurodevelopmental disorders (e.g., autism, cerebral palsy) to better understand their growth trajectories, motor patterns, and social behaviors. Design video models to find digital biomarkers to help pediatricians and parents with early screening.</p>
-                    </li>
-                </ol>
-            </section>
-            <section class="about-subsection" aria-labelledby="future-plans-heading">
-                <h2 id="future-plans-heading" class="subsection-heading">Future Plans</h2>
-                <p>I am <strong>seeking a PhD position starting in Fall 2027</strong>, with a focus on cognition-inspired multimodal learning. If my background aligns with your research, please <a href="mailto:boyil2@illinois.edu">get in touch</a>. I would be grateful for the chance to discuss research fit and potential collaborations.</p>
-            </section>
+                <section id="research" class="about-subsection" aria-labelledby="research-heading">
+                    <h2 id="research-heading" class="subsection-heading">Research Interests</h2>
+                    <p>My research interest is what I call <strong>Child-Centric AI</strong>, which sits at the intersection of Multimodal LLMs, AI for healthcare, and World Models. My research explores <strong>Child-Centric AI</strong> through two interconnected themes.</p>
+                    <ol class="research-themes">
+                        <li>
+                            <h3>Cognition-Inspired AI</h3>
+                            <p>Study how children acquire perception, knowledge, and reasoning from limited observations and abstractions, and progressively learn about the world. Draw inspiration from <strong>how children learning</strong> to enhance the ability of MLLMs to understand and reason about spatial relationships, 3D scenes, and temporal dynamics.</p>
+                            <p class="representative-works">
+                                <strong>Representative:</strong>
+                                <a href="https://arxiv.org/abs/2602.01541">CogSense</a> (NeurIPS 2026),
+                                <a href="https://arxiv.org/abs/2608.05631">ChronoVision</a> (EMNLP 2026)
+                            </p>
+                        </li>
+                        <li>
+                            <h3>Pediatric Foundation Models</h3>
+                            <p>Develop foundation models for children's neurodevelopmental disorders (e.g., autism, cerebral palsy) to better understand their growth trajectories, motor patterns, and social behaviors. Design video models to find digital biomarkers to help pediatricians and parents with early screening.</p>
+                            <p class="representative-works">
+                                <strong>Representative:</strong>
+                                <a href="https://www.nature.com/articles/s41597-026-08907-4">ChildGait-MV</a> (Scientific Data),
+                                <a href="https://openreview.net/forum?id=i8KQIvVtSo">ChildPose</a> (NeurIPS 2026),
+                                <a href="https://arxiv.org/abs/2608.00371">ChildGait-Video</a> (ECCV 2026)
+                            </p>
+                        </li>
+                    </ol>
+                </section>
+                <section class="about-subsection" aria-labelledby="future-plans-heading">
+                    <h2 id="future-plans-heading" class="subsection-heading">Future Plans</h2>
+                    <p>I am <strong>seeking a PhD position starting in Fall 2027</strong>, with a focus on cognition-inspired multimodal learning. If my background aligns with your research, please <a href="mailto:boyil2@illinois.edu">get in touch</a>. I would be grateful for the chance to discuss research fit and potential collaborations.</p>
+                </section>
+            </div>
         </section>
 
         <section id="experiences" class="swiss-section" aria-labelledby="experiences-heading">
             <h2 id="experiences-heading" class="section-heading">Experiences</h2>
             <div class="experience-timeline">
-                <section class="timeline-group" aria-labelledby="education-heading">
+                <section aria-labelledby="education-heading">
                     <h3 id="education-heading" class="subsection-heading timeline-label">Education</h3>
                     <ul class="timeline-list">
                         <li class="timeline-entry">
@@ -127,7 +138,7 @@
                         </li>
                     </ul>
                 </section>
-                <section class="timeline-group" aria-labelledby="work-experience-heading">
+                <section aria-labelledby="work-experience-heading">
                     <h3 id="work-experience-heading" class="subsection-heading timeline-label">Experience</h3>
                     <ul class="timeline-list">
                         <li class="timeline-entry">
@@ -289,7 +300,7 @@
                         <div class="pub-info">
                             <h4>Adaptive Graph Pruning for Multi-Agent Communication</h4>
                             <p class="pub-authors"><strong>Boyi Li<sup>*</sup></strong>, Zhonghan Zhao<sup>*,♡</sup>, Der-Horng Lee<sup>✉</sup>, Gaoang Wang<sup>✉</sup></p>
-                            <p class="pub-venue">ECAI 2025 · <strong class="pub-distinction">Spotlight</strong></p>
+                            <p class="pub-venue">ECAI 2025 · <strong>Spotlight</strong></p>
                             <div class="pub-actions">
                                 <a href="https://arxiv.org/abs/2506.02951">Paper</a>
                                 <a href="https://github.com/Resurgamm/AGP">Code</a>
@@ -409,7 +420,7 @@
 
         <section id="service" class="swiss-section" aria-labelledby="service-heading">
             <h2 id="service-heading" class="section-heading">Service</h2>
-            <div class="service-list">
+            <div>
                 <div class="service-row">
                     <h3 class="subsection-heading">Workshop Organizer</h3>
                     <ul class="bullet-list">

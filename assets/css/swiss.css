@@ -28,7 +28,7 @@ html {
 body { min-height: 100vh; background: var(--bg); color: var(--text); font: 1rem/1.6 var(--font); }
 a { color: var(--text); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 a:is(:hover, :focus-visible) { color: var(--accent); }
-strong, b { color: var(--accent); }
+strong { color: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 ::selection { background: var(--text); color: var(--bg); }
 
@@ -172,9 +172,9 @@ strong, b { color: var(--accent); }
 }
 .profile-links a:is(:hover, :focus-visible) { border-color: var(--accent); background: var(--accent-soft); }
 .profile-links svg { width: 17px; height: 17px; fill: currentColor; }
-.about-desc { grid-area: bio; max-width: 76ch; color: var(--text-dim); }
+.about-desc { grid-area: bio; color: var(--text-dim); }
 .about-desc p + p { margin-top: 14px; }
-.about-subsection { margin-top: 36px; max-width: 76ch; color: var(--text-dim); }
+.about-subsection { grid-column: 1; margin-top: 36px; color: var(--text-dim); }
 .about-subsection strong, .news-row strong { color: var(--text); }
 .subsection-heading {
     margin-bottom: 8px;
@@ -186,7 +186,7 @@ strong, b { color: var(--accent); }
 }
 .research-themes {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 26ch), 1fr));
     gap: 20px;
     margin-top: 16px;
     list-style: none;
@@ -207,6 +207,8 @@ strong, b { color: var(--accent); }
 }
 .research-themes h3 { margin-bottom: 4px; color: var(--text); font-size: 1rem; }
 .research-themes p { font-size: 0.9rem; }
+.representative-works { margin-top: 8px; }
+.representative-works strong { color: var(--accent); }
 
 .experience-timeline { --timeline-icon: 48px; --timeline-gap: 16px; }
 .timeline-list { list-style: none; }
@@ -643,13 +645,16 @@ strong, b { color: var(--accent); }
 
 .swiss-footer { padding: 32px 0; color: var(--text-muted); font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; }
 
+@media (min-width: 761px) {
+    .about-layout { margin-inline-end: calc(var(--content-gutter) / -2); }
+}
+
 @media (min-width: 761px) and (max-width: 1100px) {
     :root { --sidebar-w: 170px; }
     .pub-row { gap: 16px; }
 }
 
 @media (min-width: 761px) and (max-width: 950px) {
-    .about-layout { grid-template-areas: "intro photo" "bio bio"; row-gap: 20px; }
     .about-meta { display: block; }
     .about-sep { display: none; }
 }
@@ -685,9 +690,9 @@ strong, b { color: var(--accent); }
     :root { --content-gutter: 16px; }
     html { font-size: 16px; }
     .side-nav-links { gap: 0 12px; }
-    .about-layout { grid-template-areas: "intro photo" "bio bio"; gap: 16px; }
-    .profile-aside { width: clamp(142px, 41vw, 176px); }
-    .profile-links { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .about-layout { column-gap: 16px; }
+    .profile-aside { width: clamp(92px, 26vw, 140px); }
+    .profile-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .profile-links a { min-height: 36px; }
     .profile-links svg { width: 15px; height: 15px; }
     .about-meta { margin-top: 8px; display: block; }
